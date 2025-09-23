@@ -160,7 +160,7 @@ return [
         Illuminate\Validation\ValidationServiceProvider::class,
         Illuminate\View\ViewServiceProvider::class,
         Intervention\Image\ImageServiceProvider::class,
-        Laracon21\Colorcodeconverter\ColorcodeconverterServiceProvider::class,
+        //Laracon21\Colorcodeconverter\ColorcodeconverterServiceProvider::class,
         MehediIitdu\CoreComponentRepository\CoreComponentRepositoryServiceProvider::class,
 
         /*
